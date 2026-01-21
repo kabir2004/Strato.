@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACRE | Intelligent Software Infrastructure</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="page-transition-overlay"></div>
+    <div class="page-content-wrapper">
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="container justify-between flex items-center" style="width: 100%;">
+                <a href="#" class="logo">
+                    Strato.
+                </a>
+                <div class="flex gap-4 items-center">
+                    <a href="signin.html" class="btn btn-ghost">Sign in</a>
+                    <a href="signup.html" class="btn btn-primary">Get leads &rarr;</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero container">
+
+            <div class="hero-badge">
+                Backed by <span
+                    style="background: #F26522; color: white; padding: 2px 4px; border-radius: 2px; font-weight: bold; font-family: sans-serif; font-size: 10px;">Y</span>
+                Combinator
+            </div>
+
+            <h1 class="text-center">
+                This is Vibe GTM
+            </h1>
+
+            <p class="text-center">
+                Execute your outbound ideas at the speed of thought.
+            </p>
+
+            <div class="hero-actions flex gap-4">
+                <a href="signup.html" class="btn btn-primary" style="padding: 0.8rem 1.6rem; font-size: 1rem;">Get leads
+                    &rarr;</a>
+            </div>
+
+            <!-- Main Visual -->
+            <div class="browser-mockup-wrapper">
+                <div class="browser-chrome">
+                    <div class="browser-dot"></div>
+                    <div class="browser-dot"></div>
+                    <div class="browser-dot"></div>
+                    <!-- Optional faux URL bar -->
+                    <div style="background: #FFF; width: 40%; height: 24px; border-radius: 4px; margin-left: 12px;">
+                    </div>
+                </div>
+                <div class="dashboard-mockup">
+                    <!-- Sidebar -->
+                    <div class="dm-sidebar">
+                        <div class="dm-sidebar-section">
+                            <div class="dm-section-title">
+                                In Progress
+                                <span class="dm-count-pill">2</span>
+                            </div>
+                            <div class="dm-nav-item">
+                                <div class="dm-nav-title">RIAs with SEC exam in 6...</div>
+                                <div class="dm-nav-status">Building list...</div>
+                            </div>
+                            <div class="dm-nav-item">
+                                <div class="dm-nav-title">Broker-dealers hiring com...</div>
+                                <div class="dm-nav-status">Qualifying...</div>
+                            </div>
+                        </div>
+                        <div class="dm-sidebar-section">
+                            <div class="dm-section-title">
+                                Ready
+                                <span class="dm-count-pill">3</span>
+                            </div>
+                            <div class="dm-nav-item active">
+                                <div class="dm-nav-title">Series A-B fintechs</div>
+                                <div class="dm-nav-status">now · +47 leads</div>
+                            </div>
+                            <div class="dm-nav-item">
+                                <div class="dm-nav-title">Wealth mgmt < 50 em...</div>
+                                        <div class="dm-nav-status">2h · +32 leads</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Main Content -->
+                        <div class="dm-main">
+                            <div class="dm-query-box">
+                                Compliance leaders at Series A-B fintechs and RIAs nearing SEC/FINRA requirements.
+                            </div>
+                            <div class="dm-stats">
+                                Searched SEC filings, Crunchbase, LinkedIn<br>
+                                Found <strong>47</strong> compliance leaders matching criteria
+                            </div>
+                            <div class="dm-leads-list">
+                                <!-- Lead 1 -->
+                                <div class="dm-lead-card" id="lead-rachel">
+                                    <div class="dm-avatar">
+                                        <img src="assets/images/avatar_rachel.png" alt="Rachel Torres">
+                                    </div>
+                                    <div class="dm-lead-info">
+                                        <div class="dm-lead-name">Rachel Torres</div>
+                                        <div class="dm-lead-role">Chief Compliance Officer · Vise</div>
+                                        <div class="dm-lead-meta">Series B • SEC exam in 6 mo • no CCO tool</div>
+                                    </div>
+                                    <div class="dm-lead-actions">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                        </svg>
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 8.818h-18.738l5.472-8.813zm9.201-1.259l4.623-3.746v9.458l-4.623-5.712z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <!-- Lead 2 -->
+                                <div class="dm-lead-card" id="lead-michael">
+                                    <div class="dm-avatar">
+                                        <img src="assets/images/avatar_michael.png" alt="Michael Oduya">
+                                    </div>
+                                    <div class="dm-lead-info">
+                                        <div class="dm-lead-name">Michael Oduya</div>
+                                        <div class="dm-lead-role">Head of Compliance · Titan</div>
+                                        <div class="dm-lead-meta">Hiring compliance analyst • AUM $1B+</div>
+                                    </div>
+                                    <div class="dm-lead-actions">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <!-- Lead 3 -->
+                                <div class="dm-lead-card" id="lead-jennifer">
+                                    <div class="dm-avatar">
+                                        <img src="assets/images/avatar_jennifer.png" alt="Jennifer Walsh">
+                                    </div>
+                                    <div class="dm-lead-info">
+                                        <div class="dm-lead-name">Jennifer Walsh</div>
+                                        <div class="dm-lead-role">VP Compliance & Risk · Altruist</div>
+                                        <div class="dm-lead-meta">Series D • broker-dealer + RIA</div>
+                                    </div>
+                                    <div class="dm-lead-actions">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <!-- Lead 4 -->
+                                <div class="dm-lead-card" id="lead-david">
+                                    <div class="dm-avatar">
+                                        <img src="assets/images/avatar_david.png" alt="David Park">
+                                    </div>
+                                    <div class="dm-lead-info">
+                                        <div class="dm-lead-name">David Park</div>
+                                        <div class="dm-lead-role">Director of Operations · Farther</div>
+                                        <div class="dm-lead-meta">Series A • building compliance function</div>
+                                    </div>
+                                    <div class="dm-lead-actions">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Footer -->
+                            <div class="dm-footer">
+                                <div class="dm-input-faux">Refine search, start outreach...</div>
+                                <div class="dm-send-btn">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2.5">
+                                        <path d="M12 19V5m-7 7l7-7 7 7" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Integrated Details Panel -->
+                    <div id="dm-details-panel" class="dm-details-panel">
+                        <div class="dm-details-content">
+                            <div class="dm-details-header">
+                                <div class="dm-details-user">
+                                    <div class="dm-details-avatar-large">
+                                        <img id="d-avatar" src="" alt="">
+                                    </div>
+                                    <div class="dm-details-id">
+                                        <h3 id="d-name"></h3>
+                                        <p id="d-role"></p>
+                                        <div id="d-contact" class="dm-details-contact">
+                                            <!-- Icons injected via JS -->
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="dm-details-close" id="d-close">&times;</button>
+                            </div>
+                            <div class="dm-details-label">KEY SIGNALS</div>
+                            <div id="d-signals" class="dm-details-signals-list">
+                                <!-- JS Injected Content -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 1: Hyperspecific ICP -->
+        <section class="feature-section fade-in-section">
+            <div class="container">
+                <div class="feature-card-large">
+                    <div class="feature-text-panel">
+                        <div style="margin-bottom: 24px;">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" class="text-muted">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </div>
+                        <h2>Hyperspecific ICP?<br> Just ask.</h2>
+                        <p>Manufacturers who need your help to make more of a particular part? VPs at fintechs
+                            evaluating
+                            compliance tools? Find your next customers with just a prompt.</p>
+                    </div>
+                    <div class="feature-visual-panel">
+                        <div class="icp-widget">
+                            <div class="icp-header">
+                                <div class="icp-query-box">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="11" cy="11" r="8"></circle>
+                                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                    </svg>
+                                    Compliance leaders at Series A-C fintechs nearing SEC requirements
+                                </div>
+                                <div class="icp-result-count">Found 47 compliance leaders matching criteria</div>
+                            </div>
+
+                            <div class="icp-list">
+                                <!-- Item 1 -->
+                                <div class="icp-card">
+                                    <div class="icp-avatar">
+                                        <img src="assets/images/avatar_rachel.png" alt="Rachel Torres">
+                                    </div>
+                                    <div class="icp-info">
+                                        <div class="icp-name-row">
+                                            <div class="icp-name">Rachel Torres</div>
+                                            <div class="social-icons-mini">
+                                                <svg width="14" height="14" fill="#0077b5" viewBox="0 0 24 24">
+                                                    <path
+                                                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                                </svg>
+                                            </div>
+                                        </div>
+                                        <div class="icp-role">Chief Compliance Officer · Vise</div>
+                                        <div class="icp-meta">
+                                            <span style="color: #6B7280; margin-right: 4px;">Series B</span> • <span
+                                                style="color: #6B7280; margin: 0 4px;">SEC exam in 6 mo</span> • <span
+                                                style="color: #6B7280; margin-left: 4px;">no CCO tool</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Item 2 -->
+                                <div class="icp-card">
+                                    <div class="icp-avatar">
+                                        <img src="assets/images/avatar_michael.png" alt="Michael Oduya">
+                                    </div>
+                                    <div class="icp-info">
+                                        <div class="icp-name-row">
+                                            <div class="icp-name">Michael Oduya</div>
+                                            <div class="social-icons-mini">
+                                                <svg width="14" height="14" fill="#0077b5" viewBox="0 0 24 24">
+                                                    <path
+                                                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                                </svg>
+                                                <svg width="14" height="14" fill="#EA4335" viewBox="0 0 24 24">
+                                                    <path
+                                                        d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                                                </svg>
+                                            </div>
+                                        </div>
+                                        <div class="icp-role">Head of Compliance · Titan</div>
+                                        <div class="icp-meta">
+                                            Hiring compliance analyst • AUM $1B+
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Item 3 -->
+                                <div class="icp-card">
+                                    <div class="icp-avatar">
+                                        <img src="assets/images/avatar_jennifer.png" alt="Jennifer Walsh">
+                                    </div>
+                                    <div class="icp-info">
+                                        <div class="icp-name-row">
+                                            <div class="icp-name">Jennifer Walsh</div>
+                                            <div class="social-icons-mini">
+                                                <svg width="14" height="14" fill="#0077b5" viewBox="0 0 24 24">
+                                                    <path
+                                                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                                </svg>
+                                            </div>
+                                        </div>
+                                        <div class="icp-role">VP Compliance & Risk · Altruist</div>
+                                        <div class="icp-meta">
+                                            Series D • broker-dealer + RIA
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Item 4 -->
+                                <div class="icp-card">
+                                    <div class="icp-avatar">
+                                        <img src="assets/images/avatar_david.png" alt="David Park">
+                                    </div>
+                                    <div class="icp-info">
+                                        <div class="icp-name-row">
+                                            <div class="icp-name">David Park</div>
+                                            <div class="social-icons-mini">
+                                                <svg width="14" height="14" fill="#0077b5" viewBox="0 0 24 24">
+                                                    <path
+                                                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                                </svg>
+                                            </div>
+                                        </div>
+                                        <div class="icp-role">Director of Operations · Farther</div>
+                                        <div class="icp-meta">
+                                            Series A • building compliance function
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="icp-more">
+                                    + 43 more leads
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 1.5: Profile Signals (New) -->
+        <section class="feature-section fade-in-section" style="background: #FFFFFF;">
+            <div class="container">
+                <div class="feature-card-large">
+                    <!-- Visual Panel (Left - Widget) -->
+                    <div class="feature-visual-panel" style="padding: 2rem;">
+                        <div class="profile-widget">
+                            <!-- Profile Header -->
+                            <div class="pw-header">
+                                <div class="pw-user">
+                                    <div class="pw-avatar">
+                                        <img src="assets/images/avatar_jennifer.png" alt="Jennifer Walsh">
+                                        <div class="pw-avatar-badge">
+                                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                                                <!-- Simple squiggle icon for Rippling -->
+                                                <path d="M21 12a9 9 0 1 1-6.219-8.56" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <div class="pw-user-info">
+                                        <h3>Jennifer Walsh</h3>
+                                        <p>VP of Product · Rippling</p>
+                                    </div>
+                                </div>
+                                <div class="pw-meta">
+                                    <div class="pw-contact-row">
+                                        <span>jennifer.walsh@rippling.com</span>
+                                        <span class="bullseye-badge">BULLSEYE</span>
+                                    </div>
+                                    <div class="pw-contact-row">
+                                        <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                            <circle cx="12" cy="10" r="3"></circle>
+                                        </svg>
+                                        San Francisco, CA
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Body: Experience & Signals -->
+                            <div class="pw-body">
+                                <!-- Column 1: Experience -->
+                                <div class="pw-col-exp">
+                                    <div class="pw-section-title">Experience</div>
+                                    <div class="exp-list">
+                                        <!-- Job 1 -->
+                                        <div class="exp-item">
+                                            <div class="exp-logo" style="background-color: #1877F2; color: white;">
+                                                <!-- Meta Logo (Infinity) -->
+                                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                                    <path
+                                                        d="M12 5.83c-1.85-.31-3.69.44-5.18 2.08l-.16.18C5.22 9.68 3.84 10.5 2.5 10.5c-1.12 0-2.26-.64-2.5-1.92 0-1.15.65-2.02 1.62-2.57.94-.53 2.1-.55 3.09-.07l.21.1C6.26 6.66 8.01 7.24 9.68 7.24c.72 0 1.43-.11 2.1-.31.06-.02.13-.04.19-.06.01-.01.03-.02.04-.02.68.2 1.4.31 2.12.31 1.67 0 3.42-.58 4.76-1.2l.21-.1c.98-.48 2.15-.46 3.09.07.97.55 1.62 1.42 1.62 2.57-.24 1.28-1.38 1.92-2.5 1.92-1.34 0-2.72-.82-4.16-2.41l-.16-.18c-1.49-1.64-3.33-2.39-5.18-2.08-.18.03-.35.07-.53.11-.17-.04-.34-.08-.52-.11z" />
+                                                    <path
+                                                        d="M12 18.17c1.85.31 3.69-.44 5.18-2.08l.16-.18c1.44-1.59 2.82-2.41 4.16-2.41 1.12 0 2.26.64 2.5 1.92 0 1.15-.65 2.02-1.62 2.57-.94.53-2.1.55-3.09.07l-.21-.1c-1.33-.62-3.09-1.2-4.76-1.2-.72 0-1.44.11-2.12.31-.01.01-.03.01-.04.02-.06.02-.13.04-.19.06-.68-.2-1.38-.31-2.1-.31-1.67 0-3.42.58-4.76 1.2l-.21.1c-.98.48-2.15.46-3.09-.07-.97-.55-1.62-1.42-1.62-2.57.24-1.28 1.38-1.92 2.5-1.92 1.34 0 2.72.82 4.16 2.41l.16.18c1.49 1.64 3.33 2.39 5.18 2.08.18-.03.35-.07.52-.11.18.04.35.08.53.11z" />
+                                                </svg>
+                                            </div>
+                                            <div class="exp-details">
+                                                <h4>VP of Product</h4>
+                                                <p>Meta · 2023 - Present</p>
+                                            </div>
+                                        </div>
+                                        <!-- Job 2 -->
+                                        <div class="exp-item">
+                                            <div class="exp-logo"
+                                                style="background-color: #FFFFFF; color: #EA4335; border: 1px solid #ECECEC;">
+                                                <!-- Google G -->
+                                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                                    <path
+                                                        d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z" />
+                                                </svg>
+                                            </div>
+                                            <div class="exp-details">
+                                                <h4>Sr. Director PM</h4>
+                                                <p>Google · 2020 - 2023</p>
+                                            </div>
+                                        </div>
+                                        <!-- Job 3 -->
+                                        <div class="exp-item">
+                                            <div class="exp-logo" style="background-color: #000; color: white;">
+                                                <!-- Palantir (approximate P or radial) -->
+                                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                                    <path
+                                                        d="M12,2L12,2C6.5,2,2,6.5,2,12s4.5,10,10,10s10-4.5,10-10S17.5,2,12,2z M12,18c-3.3,0-6-2.7-6-6s2.7-6,6-6s6,2.7,6,6 S15.3,18,12,18z" />
+                                                    <circle cx="12" cy="12" r="3" />
+                                                </svg>
+                                            </div>
+                                            <div class="exp-details">
+                                                <h4>Product Lead</h4>
+                                                <p>Palantir · 2017 - 2020</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Column 2: Key Signals -->
+                                <div class="pw-col-sig">
+                                    <div class="pw-section-title">Key Signals</div>
+                                    <div class="signals-grid">
+                                        <!-- Card 1 -->
+                                        <div class="signal-card width-full">
+                                            <div>
+                                                <div class="sig-title">Active Tool Evaluation</div>
+                                                <div class="sig-text">Posted about evaluating workflow automation tools
+                                                    for
+                                                    her product team.</div>
+                                            </div>
+                                            <div class="sig-tags">
+                                                <div class="sig-tag">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="#0077b5">
+                                                        <path
+                                                            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                                                    </svg>
+                                                    LinkedIn
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- Card 2 -->
+                                        <div class="signal-card">
+                                            <div>
+                                                <div class="sig-title">Budget Authority</div>
+                                                <div class="sig-text">Meta Reality Labs. Jennifer leads team of 60
+                                                    with direct budget.</div>
+                                            </div>
+                                            <div class="sig-tags">
+                                                <div class="sig-tag">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="#029F75">
+                                                        <path
+                                                            d="M12 2L2 7l10 5 10-5-10-5zm0 9l2.5-1.25L12 8.5l-2.5 1.25L12 11zm0 2.5l-5-2.5-5 2.5L12 22l10-8.5-5-2.5-5 2.5z" />
+                                                    </svg>
+                                                    TechCrunch
+                                                </div>
+                                                <div class="sig-tag">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="#2563EB">
+                                                        <rect x="2" y="2" width="20" height="20" rx="4" />
+                                                    </svg>
+                                                    Crunchbase
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- Card 3 -->
+                                        <div class="signal-card width-full">
+                                            <div>
+                                                <div class="sig-title">Hiring Signal</div>
+                                                <div class="sig-text">Hiring 5 PMs and 3 Product Ops roles—team scaling,
+                                                    process gaps.</div>
+                                            </div>
+                                            <div class="sig-tags">
+                                                <div class="sig-tag">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="#1877F2">
+                                                        <path
+                                                            d="M12 5.83c-1.85-.31-3.69.44-5.18 2.08l-.16.18C5.22 9.68 3.84 10.5 2.5 10.5c-1.12 0-2.26-.64-2.5-1.92 0-1.15.65-2.02 1.62-2.57.94-.53 2.1-.55 3.09-.07l.21.1C6.26 6.66 8.01 7.24 9.68 7.24c.72 0 1.43-.11 2.1-.31.06-.02.13-.04.19-.06.01-.01.03-.02.04-.02.68.2 1.4.31 2.12.31 1.67 0 3.42-.58 4.76-1.2l.21-.1c.98-.48 2.15-.46 3.09.07.97.55 1.62 1.42 1.62 2.57-.24 1.28-1.38 1.92-2.5 1.92-1.34 0-2.72-.82-4.16-2.41l-.16-.18c-1.49-1.64-3.33-2.39-5.18-2.08-.18.03-.35.07-.53.11-.17-.04-.34-.08-.52-.11z" />
+                                                    </svg>
+                                                    Meta Careers
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- Card 4 -->
+                                        <div class="signal-card">
+                                            <div>
+                                                <div class="sig-title">Recent Interview</div>
+                                                <div class="sig-text">Spoke at SaaStr about scaling product teams
+                                                    efficiently.</div>
+                                            </div>
+                                            <div class="sig-tags">
+                                                <div class="sig-tag">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="#4B5563">
+                                                        <path
+                                                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                                    </svg>
+                                                    SaaStr
+                                                </div>
+                                                <div class="sig-tag">
+                                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="#FF0000">
+                                                        <path
+                                                            d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-7.615 11.816v-6l5 3-5 3z" />
+                                                    </svg>
+                                                    YouTube
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Text Panel (Right) -->
+                    <div class="feature-text-panel" style="border-left: 1px solid #E2E8F0;">
+                        <div style="margin-bottom: 24px;">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor" class="text-main">
+                                <path
+                                    d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.64 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2zm-2 1H8v-6c0-2.48 1.51-4.5 4-4.5s4 2.02 4 4.5v6z" />
+                            </svg>
+                        </div>
+                        <h2>Every signal and enrichment captured in one place</h2>
+                        <p>Job changes, funding rounds, hiring sprees, tech stack—we surface the best leads by taking
+                            every
+                            signal and piece of information into account.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Every Lead Ranked -->
+        <section class="feature-section fade-in-section" style="background: #FFFFFF;">
+            <div class="container">
+                <div class="feature-card-large">
+                    <!-- Visual Panel Left -->
+                    <div class="feature-visual-panel">
+                        <div class="ranking-widget">
+                            <div class="ranking-header">
+                                <div class="ranking-title">Ranked Leads</div>
+                                <div class="ranking-loading">
+                                    <span class="spinner"></span> Analyzing fit...
+                                </div>
+                            </div>
+                            <div id="ranking-body" style="position: relative; min-height: 300px;">
+                                <!-- Upload State -->
+                                <div id="ranking-upload-state" class="ranking-state">
+                                    <div class="upload-icon-box">
+                                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                            <polyline points="17 8 12 3 7 8"></polyline>
+                                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                                        </svg>
+                                    </div>
+                                    <div class="upload-text">Uploading leads.csv</div>
+                                    <div class="upload-progress-track">
+                                        <div class="upload-progress-fill"></div>
+                                    </div>
+                                </div>
+
+                                <!-- List State (Will be populated by JS) -->
+                                <div id="ranking-list-container" class="ranking-list"
+                                    style="opacity: 0; transition: opacity 0.5s;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Text Panel Right -->
+                    <div class="feature-text-panel" style="border-left: 1px solid #E2E8F0;">
+                        <div style="margin-bottom: 24px;">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" class="text-muted">
+                                <path d="M12 20V10"></path>
+                                <path d="M18 20V4"></path>
+                                <path d="M6 20v-4"></path>
+                            </svg>
+                        </div>
+                        <h2>Every lead ranked</h2>
+                        <p>Upload any CSV or let Strato. find leads—either way, every prospect gets scored and ranked by
+                            fit.
+                            Your best opportunities bubble to the top automatically.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Automated Outbound -->
+        <section class="feature-section fade-in-section">
+            <div class="container">
+                <div class="feature-card-large">
+                    <!-- Text Panel Left -->
+                    <div class="feature-text-panel">
+                        <div style="margin-bottom: 24px;">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5" class="text-muted">
+                                <path d="M22 2L11 13"></path>
+                                <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+                            </svg>
+                        </div>
+                        <h2>Automated, <em>tasteful</em> outbound</h2>
+                        <p>Increase conversion and meetings booked with personalized emails that sound like you wrote
+                            them,
+                            because they're based on real research, not templates.</p>
+                    </div>
+
+                    <!-- Visual Panel Right -->
+                    <div class="feature-visual-panel">
+                        <div class="timeline-widget">
+                            <div class="timeline-track">
+                                <!-- Step 1: Start -->
+                                <div class="timeline-step step-start">
+                                    <div class="t-icon-box">
+                                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                            <path
+                                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z" />
+                                        </svg>
+                                    </div>
+                                    <div class="t-label">Lead Found</div>
+                                    <div class="t-sub">Day 0</div>
+                                </div>
+
+                                <div class="timeline-connector"></div>
+
+                                <!-- Step 2: Email -->
+                                <div class="timeline-step step-active">
+                                    <div class="t-icon-box">
+                                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                            <path
+                                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                                        </svg>
+                                        <div class="t-avatar-small">
+                                            <img src="assets/images/avatar_david.png" alt="Sender">
+                                        </div>
+                                    </div>
+                                    <div class="t-label">Intro Email</div>
+                                    <div class="t-sub">Sent immediately</div>
+                                </div>
+
+                                <div class="timeline-connector"></div>
+
+                                <!-- Step 3: Follow Up -->
+                                <div class="timeline-step step-success">
+                                    <div class="t-icon-box">
+                                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                            <path
+                                                d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                                        </svg>
+                                        <div class="t-avatar-small">
+                                            <img src="assets/images/avatar_david.png" alt="Sender">
+                                        </div>
+                                    </div>
+                                    <div class="t-label">Follow Up</div>
+                                    <div class="t-sub">Day 3</div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section fade-in-section">
+            <div class="container">
+                <h3 class="text-center font-bold"
+                    style="font-size: 2.25rem; margin-bottom: 4rem; letter-spacing: -0.03em;">
+                    Execute outbound at the speed of thought</h3>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <p class="quote">"This is really helpful... before, I had to spend one hour searching on
+                            external
+                            websites."</p>
+                        <div class="author-block">
+                            <span class="author-name">Founder</span>
+                            <span class="author-role">Growth Agency</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">"This is a game changer. Finding the actual people to reach out to is the hard
+                            part."</p>
+                        <div class="author-block">
+                            <span class="author-name">Founder</span>
+                            <span class="author-role">YC Company</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">"It is really impressive. I like the qualification ability, it has been saving
+                            time
+                            for sure."</p>
+                        <div class="author-block">
+                            <span class="author-name">VP Sales</span>
+                            <span class="author-role">B2B SaaS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="pricing-section fade-in-section">
+            <div class="container">
+                <h2 class="text-center font-bold"
+                    style="font-size: 3rem; margin-bottom: 4rem; letter-spacing: -0.04em;">
+                    Pricing</h2>
+                <div class="testimonial-grid" style="align-items: flex-start;"> <!-- Reuse grid for 3 columns -->
+
+                    <div class="pricing-card">
+                        <h3 class="font-bold text-xl mb-2">Basic</h3>
+                        <p class="text-sm text-muted mb-6">Essential tools to qualify leads.</p>
+                        <div style="font-size: 3rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 0.5rem;">
+                            $75
+                        </div>
+                        <p class="text-sm text-muted mb-8">Per user per month</p>
+                        <a href="#" class="btn btn-primary"
+                            style="background: white; color: black; border: 1px solid #E2E8F0; margin-bottom: 2rem;">Start
+                            5-day free trial</a>
+                        <ul class="feature-list">
+                            <li><span class="check">✓</span> Deep search</li>
+                            <li><span class="check">✓</span> Contact enrichment</li>
+                            <li><span class="check">✓</span> Outbound copilot Chrome extension</li>
+                            <li><span class="check">✓</span> LinkedIn outbound analytics</li>
+                        </ul>
+                    </div>
+
+                    <div class="pricing-card highlight">
+                        <div class="popular-badge">MOST POPULAR</div>
+                        <h3 class="font-bold text-xl mb-2">Pro</h3>
+                        <p class="text-sm text-muted mb-6">Full AI-powered prospecting.</p>
+                        <div style="font-size: 3rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 0.5rem;">
+                            $125
+                        </div>
+                        <p class="text-sm text-muted mb-8">Per user per month</p>
+                        <a href="#" class="btn btn-primary" style="margin-bottom: 2rem;">Start 5-day free trial</a>
+                        <ul class="feature-list">
+                            <li><span class="check">✓</span> Deep search</li>
+                            <li><span class="check">✓</span> Automated outbound</li>
+                            <li><span class="check">✓</span> Contact enrichment</li>
+                            <li><span class="check">✓</span> Outbound copilot Chrome extension</li>
+                            <li><span class="check">✓</span> LinkedIn outbound analytics</li>
+                        </ul>
+                    </div>
+
+                    <div class="pricing-card">
+                        <h3 class="font-bold text-xl mb-2">Enterprise</h3>
+                        <p class="text-sm text-muted mb-6">Advanced controls and support.</p>
+                        <div style="font-size: 3rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 0.5rem;">
+                            Custom</div>
+                        <p class="text-sm text-muted mb-8">Tailored to your team's needs</p>
+                        <a href="#" class="btn btn-primary"
+                            style="background: white; color: black; border: 1px solid #E2E8F0; margin-bottom: 2rem;">Talk
+                            to
+                            Sales</a>
+                        <ul class="feature-list">
+                            <li><span class="check">✓</span> Team outbound observability</li>
+                            <li><span class="check">✓</span> Custom integrations</li>
+                            <li><span class="check">✓</span> SAML/SSO authentication</li>
+                            <li><span class="check">✓</span> SLA guarantees</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <div class="cta-footer text-center fade-in-section">
+            <h2 class="font-bold" style="font-size: 2.5rem; letter-spacing: -0.04em; margin-bottom: 1rem;">Find your
+                next
+                customers with just a prompt</h2>
+            <p class="text-muted text-lg"
+                style="margin-bottom: 2.5rem; max-width: 600px; margin-left: auto; margin-right: auto;">Set Strato.
+                loose
+                and
+                reach prospects who want to buy now.</p>
+            <a href="signup.html" class="btn btn-primary" style="padding: 1rem 2rem; font-size: 1.125rem;">Get leads
+                &rarr;</a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="container flex justify-between items-center">
+                <div>
+                    &copy; 2026 Strato. Atride Research, Inc. All rights reserved. <a href="mailto:hello@strato.ai"
+                        class="text-muted hover:text-black">hello@strato.ai</a>
+                </div>
+                <div class="footer-links flex">
+                    <a href="#">LinkedIn Copilot</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
